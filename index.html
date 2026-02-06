@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Player</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>if(typeof jQuery==='undefined'){var s=document.createElement('script');s.src='https://code.jquery.com/jquery-4.0.0.min.js';document.head.appendChild(s);}</script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+   
+    <div id="header">
+        <div id="logo">Code Player</div>
+        <div class="button-container">
+            <div class="button active" id="html">HTML</div>
+            <div class="button" id="css">CSS</div>
+            <div class="button" id="js">JavaScript</div>
+            <div class="button active" id="output">Output</div>
+        </div>
+    </div> 
+    <textarea class="panel" id="htmlpanel"><p>hello world</p></textarea>
+    <textarea class="panel hidden" id="csspanel">p {color: blue;}</textarea>
+    <textarea class="panel hidden" id="jspanel">alert("Hello from JavaScript!");</textarea>
+    <iframe class="panel" id="outputpanel"></iframe>
+    <script src="./javascript.js"></script>
+</body>
+</html>
